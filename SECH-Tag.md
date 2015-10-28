@@ -20,9 +20,11 @@ Der `<sech-meta>` Teil wird optional in den Header der Seite eingefügt um allge
 
 oder
 
-``<head>
+```html
+<head>
     <sech-meta topic="Programmierer" type="misc" mediaType="unknown" provider="ZBW" licence="unknown">
-</head>``
+</head>
+```
 
 ## SECH-Link
 Der obligatorische `<sech-link>` Teil eines SECH-Tags umschließt einen Bereich, der mit Inhalt angereichert werden soll. Dieser kann hervorgehoben dargestellt werden.
