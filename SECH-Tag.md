@@ -91,7 +91,7 @@ class sech
 class tag
     var topic = String()
     var type = [person, location, organization, misc]
-    var isMainTopic = Boolean (false)
+    var isMainTopic = false
 
 class filter
     var mediaType = [image, unknown, ?]
