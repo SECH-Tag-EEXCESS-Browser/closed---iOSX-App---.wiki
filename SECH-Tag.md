@@ -12,11 +12,11 @@ Die vier optionalen Filter Attribute `type=""`, `mediaType=""`, `provider=""` un
 [optional]
 Der `<sech-meta>` Teil wird optional in den Header der Seite eingefügt um allgemeine Attribute für die Seite als Ganzes definieren zu können.
 
-````html
+```html
 <head>
     <sech-meta topic="text">
 </head>
-````
+```
 
 oder
 
@@ -29,9 +29,11 @@ oder
 ## SECH-Link
 Der obligatorische `<sech-link>` Teil eines SECH-Tags umschließt einen Bereich, der mit Inhalt angereichert werden soll. Dieser kann hervorgehoben dargestellt werden.
 
-`<body>
+```html5
+<body>
     <sech-link topic="text"> … </sech-link>
-</body>`
+</body>
+```
 
 oder
 
