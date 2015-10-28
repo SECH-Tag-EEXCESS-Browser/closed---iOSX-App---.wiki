@@ -94,7 +94,7 @@ class tag
     var isMainTopic = Boolean (false)
 
 class filter
-    var mediaType = [String](?)
+    var mediaType = [?]
     var provider = [Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia,?]
-    var licence = [String](?)
+    var licence = [?]
 ```
