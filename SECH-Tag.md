@@ -12,7 +12,7 @@ Die vier optionalen Filter Attribute `type=""`, `mediaType=""`, `provider=""` un
 [optional]
 Der `<sech-meta>` Teil wird optional in den Header der Seite eingefügt um allgemeine Attribute für die Seite als Ganzes definieren zu können.
 
-```html5
+```html
 <head>
     <sech-meta topic="text">
 </head>
