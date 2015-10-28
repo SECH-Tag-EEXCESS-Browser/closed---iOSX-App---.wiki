@@ -64,6 +64,9 @@ oder
 ## Tag
 Der SECH Tag schließlich besteht aus allen drei Teilen (soweit vorhanden), dabei wird der SECH-Link Teil am stärksten gewichtet.
 
+Dabei akkumulieren die topics und types.
+Die mediaTypes, provider und licences hingegen ersetzen sich mit zunehmender Priorität in Richtung SECH-Link.
+
 ## Klassen Implementierung
 Es entsteht ein Objekt der Klasse sech:
 
@@ -74,7 +77,7 @@ Es entsteht ein Objekt der Klasse sech:
 
 class tag
     var topic = String()
-    var type = [String](person, location, organization, misc)
+    var type = [person, location, organization, misc]
     var isMainTopic = Boolean (false)
 
 class filter
