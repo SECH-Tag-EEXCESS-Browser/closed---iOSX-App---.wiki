@@ -47,7 +47,7 @@ oder
 [optional]
 Der `<sech-section>` Teil wir optional im Body des HTML5 Quellcodes platziert und umschließt einen oder mehrere `<sech-link>` Teile. Damit kann dem SECH-Link Teil ein erweiterter Themenbezug beiseite gestellt werden.
 
-```
+```html
 <body>
     <sech-section topic="text">
     …
