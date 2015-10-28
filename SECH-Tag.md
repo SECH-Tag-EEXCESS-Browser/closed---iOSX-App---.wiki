@@ -95,6 +95,6 @@ class tag
 
 class filter
     var mediaType = [String](?)
-    var provider = [String](Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia)
+    var provider = [Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia,?]
     var licence = [String](?)
 ```
