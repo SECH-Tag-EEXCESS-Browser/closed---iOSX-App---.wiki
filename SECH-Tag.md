@@ -29,7 +29,7 @@ oder
 ## SECH-Link
 Der obligatorische `<sech-link>` Teil eines SECH-Tags umschließt einen Bereich, der mit Inhalt angereichert werden soll. Dieser kann hervorgehoben dargestellt werden.
 
-```html5
+```html
 <body>
     <sech-link topic="text"> … </sech-link>
 </body>
@@ -37,23 +37,28 @@ Der obligatorische `<sech-link>` Teil eines SECH-Tags umschließt einen Bereich,
 
 oder
 
-`<body>
+```html
+<body>
     <sech-link topic="Ada" type="person" mediaType="image" provider="ZBW" licence="unknown">Ada Lovelace</sech-link>
-</body>`
+</body>
+```
 
 ## SECH-Section
 [optional]
 Der `<sech-section>` Teil wir optional im Body des HTML5 Quellcodes platziert und umschließt einen oder mehrere `<sech-link>` Teile. Damit kann dem SECH-Link Teil ein erweiterter Themenbezug beiseite gestellt werden.
 
-`<body>
+```
+<body>
     <sech-section topic="text">
     …
     </sech-section>
-</body>`
+</body>
+```
 
 oder
 
-`<html>
+```html
+<html>
 <head>
     <sech-meta topic="Programmierer" type="misc" mediaType="unknown" provider="ZBW" licence="unknown">
 </head>
@@ -65,7 +70,8 @@ oder
     …
     </sech-section>
 </body>
-</html>`
+</html>
+```
 
 ## Tag
 Der SECH Tag schließlich besteht aus allen drei Teilen (soweit vorhanden), dabei wird der SECH-Link Teil am stärksten gewichtet.
@@ -76,17 +82,19 @@ Die mediaTypes, provider und licences hingegen ersetzen sich mit zunehmender Pri
 ## Klassen Implementierung
 Es entsteht ein Objekt der Klasse sech:
 
-`class sech
+```swift
+class sech
     var id = String()
     var tag = [String:tag]() //jeweils ein Objekt für Link, Section, Meta
-    var filter = [String:filter]()`
+    var filter = [String:filter]()
 
-`class tag
+class tag
     var topic = String()
     var type = [person, location, organization, misc]
-    var isMainTopic = Boolean (false)`
+    var isMainTopic = Boolean (false)
 
-`class filter
+class filter
     var mediaType = [String](?)
     var provider = [String](Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia)
-    var licence = [String](?)`
+    var licence = [String](?)
+```
