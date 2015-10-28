@@ -78,9 +78,9 @@ Es entsteht ein Objekt der Klasse sech:
 `class tag
     var topic = String()
     var type = [person, location, organization, misc]
-    var isMainTopic = Boolean (false)
+    var isMainTopic = Boolean (false)`
 
-class filter
+`class filter
     var mediaType = [String](?)
     var provider = [String](Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia)
     var licence = [String](?)`
