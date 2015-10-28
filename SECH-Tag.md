@@ -1,5 +1,3 @@
-# SECH Tag
-
 ## Allgemeines
 Ein SECH-Tag gibt dem Ersteller einer HTML5 Seite die Möglichkeit seinen Content dynamisch anzureichern. Dazu kann er einige Attribute definieren.
 Ein SECH-Tag besteht aus bis zu drei Teilen, die an verschiedenen Stellen in den HTML5 Quellcode der Seite eingefügt werden können.
