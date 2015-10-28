@@ -73,9 +73,9 @@ Es entsteht ein Objekt der Klasse sech:
 `class sech
     var id = String()
     var tag = [String:tag]() //jeweils ein Objekt für Link, Section, Meta
-    var filter = [String:filter]()
+    var filter = [String:filter]()`
 
-class tag
+`class tag
     var topic = String()
     var type = [person, location, organization, misc]
     var isMainTopic = Boolean (false)
